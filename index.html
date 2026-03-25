@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VELOR – Experience the power of soft luxury fragrances. Premium perfumes for men and women, founded by Vishu Rana.">
+    <title>VELOR | Luxury Perfumes – Soft & Long-Lasting Fragrances</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== PRELOADER ========== -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">VELOR</div>
+            <div class="preloader-bar"><div class="preloader-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-v">V</span>ELOR
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#men" class="nav-link">Men</a></li>
+                <li><a href="#women" class="nav-link">Women</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-icon-btn" id="searchBtn" aria-label="Search"><i class="fas fa-search"></i></button>
+                <button class="nav-icon-btn" id="cartBtn" aria-label="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="hero">
+        <!-- Glossy black background with golden light effects -->
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+            <div class="hero-golden-orb hero-golden-orb-1"></div>
+            <div class="hero-golden-orb hero-golden-orb-2"></div>
+            <div class="hero-golden-orb hero-golden-orb-3"></div>
+            <div class="hero-light-ray hero-light-ray-1"></div>
+            <div class="hero-light-ray hero-light-ray-2"></div>
+            <div class="hero-light-ray hero-light-ray-3"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+            <!-- Decorative animated rings -->
+            <div class="hero-ring hero-ring-1"></div>
+            <div class="hero-ring hero-ring-2"></div>
+        </div>
+
+        <div class="hero-inner">
+            <!-- Left: Text Content -->
+            <div class="hero-content">
+                <div class="hero-badge fade-up">
+                    <span class="badge-line"></span>
+                    <span>Luxury Fragrances</span>
+                    <span class="badge-line"></span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="hero-line fade-up" style="--delay: 0.2s">
+                        <span class="hero-word">Experience</span> <span class="hero-word">The</span>
+                    </span>
+                    <span class="hero-line hero-highlight fade-up" style="--delay: 0.4s">
+                        <span class="hero-word">Power</span> <span class="hero-word">of</span> <span class="hero-word">Soft</span>
+                    </span>
+                    <span class="hero-line fade-up" style="--delay: 0.6s">
+                        <span class="hero-word hero-luxury">Luxury</span>
+                    </span>
+                </h1>
+                <p class="hero-subtitle fade-up" style="--delay: 0.8s">Discover fragrances that define elegance.<br>Crafted for those who embrace sophistication.</p>
+                <div class="hero-cta-row fade-up" style="--delay: 1s">
+                    <a href="#men" class="hero-btn">
+                        <span class="hero-btn-bg"></span>
+                        <span class="hero-btn-text">Explore Collection</span>
+                        <span class="hero-btn-icon"><i class="fas fa-arrow-right"></i></span>
+                        <span class="hero-btn-shine"></span>
+                    </a>
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <span class="stat-num">50+</span>
+                            <span class="stat-label">Fragrances</span>
+                        </div>
+                        <div class="hero-stat-divider"></div>
+                        <div class="hero-stat">
+                            <span class="stat-num">10K+</span>
+                            <span class="stat-label">Customers</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Floating Perfume Bottle -->
+            <div class="hero-bottle-col fade-up" style="--delay: 0.5s">
+                <div class="hero-bottle-wrapper">
+                    <div class="bottle-glow"></div>
+                    <div class="bottle-ring-glow"></div>
+                    <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=500&h=700&fit=crop&q=90" alt="VELOR Signature Perfume" class="hero-bottle-img">
+                    <div class="bottle-reflection"></div>
+                    <div class="bottle-sparkle bottle-sparkle-1">✦</div>
+                    <div class="bottle-sparkle bottle-sparkle-2">✦</div>
+                    <div class="bottle-sparkle bottle-sparkle-3">✧</div>
+                    <div class="bottle-sparkle bottle-sparkle-4">✦</div>
+                </div>
+                <div class="hero-bottle-tag">
+                    <span class="tag-label">Signature Collection</span>
+                    <span class="tag-year">2026</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- ========== MARQUEE STRIP ========== -->
+    <div class="marquee-strip">
+        <div class="marquee-track">
+            <span>★ PREMIUM FRAGRANCES</span>
+            <span>★ LONG LASTING</span>
+            <span>★ CRAFTED WITH PASSION</span>
+            <span>★ SOFT LUXURY</span>
+            <span>★ EXCLUSIVE COLLECTION</span>
+            <span>★ PREMIUM FRAGRANCES</span>
+            <span>★ LONG LASTING</span>
+            <span>★ CRAFTED WITH PASSION</span>
+            <span>★ SOFT LUXURY</span>
+            <span>★ EXCLUSIVE COLLECTION</span>
+        </div>
+    </div>
+
+    <!-- ========== MEN'S COLLECTION ========== -->
+    <section id="men" class="products-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">For Him</span>
+                <h2 class="section-title">Men's <span class="gold">Collection</span></h2>
+                <div class="section-divider"><span class="diamond">◆</span></div>
+                <p class="section-subtitle">Bold fragrances crafted for the modern gentleman</p>
+            </div>
+            <div class="products-grid">
+                <!-- Men Product 1 -->
+                <div class="product-card reveal" style="--delay: 0.1s">
+                    <div class="product-badge">Bestseller</div>
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=400&h=500&fit=crop&q=80" alt="Noir Elegance Perfume" class="product-image">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">Sandalwood</span>
+                        <h3 class="product-name">Noir Elegance</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(128)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">₹3,499</span>
+                            <span class="product-old-price">₹4,999</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Noir Elegance" data-price="3499">
+                            <span class="btn-text">Add to Cart</span>
+                            <span class="btn-icon"><i class="fas fa-shopping-bag"></i></span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Men Product 2 -->
+                <div class="product-card reveal" style="--delay: 0.2s">
+                    <div class="product-badge new">New</div>
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1594035910387-fea081ac43c0?w=400&h=500&fit=crop&q=80" alt="Oud Royale Perfume" class="product-image">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">Vanilla Musk</span>
+                        <h3 class="product-name">Oud Royale</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span class="rating-count">(96)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">₹4,299</span>
+                            <span class="product-old-price">₹5,999</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Oud Royale" data-price="4299">
+                            <span class="btn-text">Add to Cart</span>
+                            <span class="btn-icon"><i class="fas fa-shopping-bag"></i></span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Men Product 3 -->
+                <div class="product-card reveal" style="--delay: 0.3s">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=400&h=500&fit=crop&q=80" alt="Titan Intense Perfume" class="product-image">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">Fresh Citrus</span>
+                        <h3 class="product-name">Titan Intense</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                            <span class="rating-count">(74)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">₹2,799</span>
+                            <span class="product-old-price">₹3,499</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Titan Intense" data-price="2799">
+                            <span class="btn-text">Add to Cart</span>
+                            <span class="btn-icon"><i class="fas fa-shopping-bag"></i></span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Men Product 4 -->
+                <div class="product-card reveal" style="--delay: 0.4s">
+                    <div class="product-badge limited">Limited</div>
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?w=400&h=500&fit=crop&q=80" alt="Velvet Shadow Perfume" class="product-image">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">White Rose</span>
+                        <h3 class="product-name">Velvet Shadow</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span class="rating-count">(152)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">₹5,999</span>
+                            <span class="product-old-price">₹7,999</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Velvet Shadow" data-price="5999">
+                            <span class="btn-text">Add to Cart</span>
+                            <span class="btn-icon"><i class="fas fa-shopping-bag"></i></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PARALLAX BANNER ========== -->
+    <section class="parallax-banner">
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content reveal">
+            <span class="parallax-tag">Exclusive</span>
+            <h2>A Fragrance For<br><span class="gold">Every Moment</span></h2>
+            <p>Luxury is not about price. It's about experience.</p>
+        </div>
+    </section>
+
+    <!-- ========== WOMEN'S COLLECTION ========== -->
+    <section id="women" class="products-section women-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">For Her</span>
+                <h2 class="section-title">Women's <span class="gold">Collection</span></h2>
+                <div class="section-divider"><span class="diamond">◆</span></div>
+                <p class="section-subtitle">Enchanting scents for the bold and graceful woman</p>
+            </div>
+            <div class="products-grid">
+                <!-- Women Product 1 -->
+                <div class="product-card reveal" style="--delay: 0.1s">
+                    <div class="product-badge">Bestseller</div>
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=400&h=500&fit=crop&q=80" alt="Rose Divina Perfume" class="product-image">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">Red Rose</span>
+                        <h3 class="product-name">Rose Divina</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span class="rating-count">(203)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">₹3,999</span>
+                            <span class="product-old-price">₹5,499</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Rose Divina" data-price="3999">
+                            <span class="btn-text">Add to Cart</span>
+                            <span class="btn-icon"><i class="fas fa-shopping-bag"></i></span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Women Product 2 -->
+                <div class="product-card reveal" style="--delay: 0.2s">
+                    <div class="product-badge new">New</div>
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=400&h=500&fit=crop&q=80" alt="Fleur de Lune Perfume" class="product-image">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">Floral Mist</span>
+                        <h3 class="product-name">Fleur de Lune</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(167)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">₹4,499</span>
+                            <span class="product-old-price">₹6,299</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Fleur de Lune" data-price="4499">
+                            <span class="btn-text">Add to Cart</span>
+                            <span class="btn-icon"><i class="fas fa-shopping-bag"></i></span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Women Product 3 -->
+                <div class="product-card reveal" style="--delay: 0.3s">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=400&h=500&fit=crop&q=80" alt="Ivory Bloom Perfume" class="product-image">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">White Rose</span>
+                        <h3 class="product-name">Ivory Bloom</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                            <span class="rating-count">(89)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">₹2,999</span>
+                            <span class="product-old-price">₹3,999</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Ivory Bloom" data-price="2999">
+                            <span class="btn-text">Add to Cart</span>
+                            <span class="btn-icon"><i class="fas fa-shopping-bag"></i></span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Women Product 4 -->
+                <div class="product-card reveal" style="--delay: 0.4s">
+                    <div class="product-badge limited">Limited</div>
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=400&h=500&fit=crop&q=80" alt="Velvet Orchid Perfume" class="product-image">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn"><i class="fas fa-eye"></i></button>
+                            <button class="wishlist-btn"><i class="fas fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">Vanilla Musk</span>
+                        <h3 class="product-name">Velvet Orchid</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span class="rating-count">(241)</span>
+                        </div>
+                        <div class="product-price-row">
+                            <span class="product-price">₹6,499</span>
+                            <span class="product-old-price">₹8,999</span>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Velvet Orchid" data-price="6499">
+                            <span class="btn-text">Add to Cart</span>
+                            <span class="btn-icon"><i class="fas fa-shopping-bag"></i></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-col reveal">
+                    <div class="about-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=600&h=750&fit=crop&q=80" alt="VELOR Brand Story" class="about-image">
+                        <div class="about-image-frame"></div>
+                        <div class="about-experience">
+                            <span class="exp-number">10+</span>
+                            <span class="exp-text">Years of<br>Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text-col reveal" style="--delay: 0.3s">
+                    <span class="section-tag">Our Story</span>
+                    <h2 class="section-title">About <span class="gold">VELOR</span></h2>
+                    <div class="section-divider left"><span class="diamond">◆</span></div>
+                    <p class="about-desc">
+                        <strong>VELOR</strong> is a luxury perfume brand founded and owned by <strong>Vishu Rana</strong>. Born from a deep passion for the art of fragrance, VELOR is dedicated to creating soft, enchanting, and long-lasting scents that leave an unforgettable impression.
+                    </p>
+                    <p class="about-desc">
+                        Every VELOR perfume is meticulously crafted using the finest ingredients sourced from around the world. From the delicate petals of Bulgarian roses to the rich depths of Arabian oud, each fragrance tells a story of elegance and sophistication.
+                    </p>
+                    <p class="about-desc">
+                        Our philosophy is simple — luxury should be felt, not just seen. VELOR fragrances are designed to become a part of your identity, a signature that speaks before you do.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                            <div class="feature-text">
+                                <h4>Natural Ingredients</h4>
+                                <p>100% pure essential oils</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                            <div class="feature-text">
+                                <h4>Long Lasting</h4>
+                                <p>12+ hours of fragrance</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                            <div class="feature-text">
+                                <h4>Premium Quality</h4>
+                                <p>Luxury in every drop</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT / NEWSLETTER SECTION ========== -->
+    <section id="contact" class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-wrapper reveal">
+                <div class="newsletter-content">
+                    <span class="section-tag">Stay Connected</span>
+                    <h2>Get <span class="gold">Exclusive</span> Updates</h2>
+                    <p>Subscribe to receive new launch alerts, exclusive offers, and fragrance tips from VELOR.</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <div class="input-group">
+                            <input type="email" placeholder="Enter your email address" required id="emailInput">
+                            <button type="submit" class="subscribe-btn">
+                                <span>Subscribe</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-gold-line"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo"><span class="logo-v">V</span>ELOR</a>
+                    <p>Experience the power of soft luxury. Premium fragrances crafted for those who define elegance.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#men">Men's Collection</a></li>
+                        <li><a href="#women">Women's Collection</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Return & Exchange</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact-col">
+                    <h4>Reach Us</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>New Delhi, India</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 98765 43210</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>hello@velor.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-gold-line bottom"></div>
+            <div class="footer-bottom">
+                <p>&copy; VELOR Perfumes | Owned by Vishu Rana</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- ========== CART NOTIFICATION ========== -->
+    <div class="cart-notification" id="cartNotification">
+        <i class="fas fa-check-circle"></i>
+        <span id="cartNotifText">Added to cart!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
