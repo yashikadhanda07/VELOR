@@ -1,0 +1,6 @@
+<svg width="400" height="500" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="400" height="500" fill="#111111"/>
+    <rect x="110" y="150" width="180" height="280" rx="40" fill="#333" stroke="#c9a84c"/>
+    <text x="200" y="330" font-family="Playfair Display" font-size="14" font-weight="bold" fill="#c9a84c" text-anchor="middle">VELVET SHADOW</text>
+    <rect x="160" y="90" width="80" height="60" fill="#c9a84c"/>
+</svg>

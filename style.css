@@ -794,37 +794,58 @@ a {
 }
 
 .hero-bottle-img {
-    width: 240px;
-    height: 380px;
-    object-fit: cover;
-    border-radius: 12px;
+    width: 340px;
+    height: 340px;
+    object-fit: contain;
+    border-radius: 0;
     position: relative;
     z-index: 2;
-    filter: brightness(0.95) contrast(1.1) saturate(1.05);
-    box-shadow:
-        0 20px 60px rgba(0, 0, 0, 0.6),
-        0 0 40px rgba(201, 168, 76, 0.08);
-    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    filter: brightness(1.05) contrast(1.15) saturate(1.05);
+    drop-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94), filter 0.6s ease;
 }
 
 .hero-bottle-wrapper:hover .hero-bottle-img {
-    transform: scale(1.04) rotate(1deg);
-    box-shadow:
-        0 25px 70px rgba(0, 0, 0, 0.7),
-        0 0 60px rgba(201, 168, 76, 0.15);
+    transform: scale(1.06) rotate(0.5deg);
+    filter: brightness(1.1) contrast(1.2) saturate(1.1);
+}
+
+/* Cinematic spotlight beam */
+.bottle-spotlight {
+    position: absolute;
+    width: 180px;
+    height: 500px;
+    top: -120px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(
+        to bottom,
+        rgba(201, 168, 76, 0.08),
+        rgba(201, 168, 76, 0.03) 40%,
+        transparent 80%
+    );
+    clip-path: polygon(35% 0%, 65% 0%, 80% 100%, 20% 100%);
+    z-index: 1;
+    pointer-events: none;
+    animation: spotlightPulse 5s ease-in-out infinite;
+}
+
+@keyframes spotlightPulse {
+    0%, 100% { opacity: 0.6; }
+    50% { opacity: 1; }
 }
 
 /* Bottle reflection */
 .bottle-reflection {
     position: absolute;
-    bottom: -60px;
+    bottom: -40px;
     left: 50%;
     transform: translateX(-50%) scaleY(-1);
-    width: 200px;
-    height: 100px;
-    background: linear-gradient(to bottom, rgba(201, 168, 76, 0.06), transparent);
+    width: 250px;
+    height: 80px;
+    background: linear-gradient(to bottom, rgba(201, 168, 76, 0.08), transparent);
     border-radius: 50%;
-    filter: blur(15px);
+    filter: blur(12px);
     z-index: 1;
 }
 
@@ -836,39 +857,92 @@ a {
     z-index: 3;
     pointer-events: none;
     animation: sparkleAnim 3s ease-in-out infinite;
+    text-shadow: 0 0 8px rgba(201, 168, 76, 0.6);
 }
 
 .bottle-sparkle-1 {
-    top: 15%;
-    right: 5%;
-    font-size: 1.2rem;
+    top: 10%;
+    right: 0%;
+    font-size: 1.3rem;
     animation-delay: 0s;
 }
 
 .bottle-sparkle-2 {
-    top: 40%;
-    left: 5%;
-    font-size: 0.9rem;
-    animation-delay: 0.8s;
+    top: 35%;
+    left: 0%;
+    font-size: 1rem;
+    animation-delay: 0.7s;
 }
 
 .bottle-sparkle-3 {
-    bottom: 25%;
-    right: 10%;
-    font-size: 1rem;
-    animation-delay: 1.6s;
+    bottom: 30%;
+    right: 5%;
+    font-size: 1.1rem;
+    animation-delay: 1.4s;
 }
 
 .bottle-sparkle-4 {
-    top: 10%;
-    left: 15%;
-    font-size: 0.8rem;
-    animation-delay: 2.2s;
+    top: 5%;
+    left: 10%;
+    font-size: 0.9rem;
+    animation-delay: 2s;
+}
+
+.bottle-sparkle-5 {
+    bottom: 15%;
+    left: 3%;
+    font-size: 0.85rem;
+    animation-delay: 0.4s;
+}
+
+.bottle-sparkle-6 {
+    top: 55%;
+    right: -2%;
+    font-size: 1rem;
+    animation-delay: 1.8s;
 }
 
 @keyframes sparkleAnim {
-    0%, 100% { opacity: 0; transform: scale(0.5) rotate(0deg); }
-    50% { opacity: 1; transform: scale(1.2) rotate(180deg); }
+    0%, 100% { opacity: 0; transform: scale(0.3) rotate(0deg); }
+    50% { opacity: 1; transform: scale(1.3) rotate(180deg); }
+}
+
+/* Floating gold dust particles container */
+.bottle-dust {
+    position: absolute;
+    inset: -40px;
+    z-index: 1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.gold-dust-particle {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: var(--gold);
+    border-radius: 50%;
+    opacity: 0;
+    animation: dustFloat var(--dust-duration, 6s) ease-in-out infinite;
+    animation-delay: var(--dust-delay, 0s);
+    box-shadow: 0 0 4px rgba(201, 168, 76, 0.5);
+}
+
+@keyframes dustFloat {
+    0% {
+        opacity: 0;
+        transform: translateY(60px) translateX(0) scale(0);
+    }
+    15% { opacity: 0.8; }
+    50% {
+        opacity: 1;
+        transform: translateY(-30px) translateX(var(--dust-drift, 10px)) scale(1);
+    }
+    85% { opacity: 0.4; }
+    100% {
+        opacity: 0;
+        transform: translateY(-80px) translateX(var(--dust-drift-end, -10px)) scale(0.5);
+    }
 }
 
 /* Bottle tag */
@@ -876,7 +950,7 @@ a {
     display: flex;
     align-items: center;
     gap: 12px;
-    margin-top: 30px;
+    margin-top: 20px;
     padding: 10px 24px;
     background: rgba(201, 168, 76, 0.06);
     border: 1px solid rgba(201, 168, 76, 0.15);
@@ -896,7 +970,6 @@ a {
     font-family: var(--font-display);
     font-size: 0.85rem;
     font-weight: 700;
-    color: var(--white);
     padding: 3px 12px;
     background: linear-gradient(135deg, var(--gold-dark), var(--gold));
     border-radius: 20px;
@@ -967,13 +1040,13 @@ a {
     }
 
     .hero-bottle-wrapper {
-        width: 260px;
-        height: 360px;
+        width: 300px;
+        height: 340px;
     }
 
     .hero-bottle-img {
-        width: 200px;
-        height: 310px;
+        width: 280px;
+        height: 280px;
     }
 
     .hero-ring-1,
@@ -996,13 +1069,13 @@ a {
     }
 
     .hero-bottle-wrapper {
-        width: 220px;
-        height: 300px;
+        width: 260px;
+        height: 290px;
     }
 
     .hero-bottle-img {
-        width: 170px;
-        height: 260px;
+        width: 240px;
+        height: 240px;
     }
 
     .hero-golden-orb-1 {
@@ -1040,13 +1113,13 @@ a {
     }
 
     .hero-bottle-wrapper {
-        width: 180px;
-        height: 260px;
+        width: 220px;
+        height: 250px;
     }
 
     .hero-bottle-img {
-        width: 140px;
-        height: 220px;
+        width: 200px;
+        height: 200px;
     }
 }
 
@@ -1414,7 +1487,7 @@ a {
 .parallax-banner {
     position: relative;
     height: 450px;
-    background: url('https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=1920&h=600&fit=crop&q=80') center/cover no-repeat fixed;
+    background: url('images/banner-bg.svg') center/cover no-repeat fixed;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -2091,3 +2164,190 @@ a {
         height: 280px;
     }
 }
+
+/* ---------- FEATURED IN ---------- */
+.featured-in {
+    padding: 60px 0;
+    background: var(--black-light);
+    border-bottom: 1px solid rgba(201, 168, 76, 0.1);
+}
+
+.featured-label {
+    display: block;
+    text-align: center;
+    font-family: var(--font-accent);
+    font-size: 0.9rem;
+    font-style: italic;
+    color: var(--white-muted);
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.featured-logos {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 40px;
+    opacity: 0.6;
+}
+
+.featured-logo {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: var(--white-muted);
+    transition: var(--transition-fast);
+}
+
+.featured-logo:hover {
+    color: var(--gold);
+    opacity: 1;
+}
+
+/* ---------- TESTIMONIALS ---------- */
+.testimonials-section {
+    padding: 100px 0;
+    background: var(--black);
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.testimonial-card {
+    background: var(--black-card);
+    padding: 40px;
+    border-radius: var(--radius);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    position: relative;
+    transition: var(--transition);
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold-glow);
+}
+
+.quote-icon {
+    font-size: 2rem;
+    color: var(--gold-subtle);
+    margin-bottom: 20px;
+}
+
+.testimonial-text {
+    font-family: var(--font-accent);
+    font-size: 1.1rem;
+    font-style: italic;
+    line-height: 1.8;
+    color: var(--white-soft);
+    margin-bottom: 30px;
+}
+
+.testimonial-user {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1.5px solid var(--gold);
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name {
+    font-weight: 600;
+    color: var(--white);
+    font-size: 0.95rem;
+}
+
+.user-role {
+    font-size: 0.75rem;
+    color: var(--white-muted);
+}
+
+/* ---------- ABOUT SIGNATURE ---------- */
+.about-signature {
+    margin: 30px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.signature-img {
+    width: 150px;
+    height: auto;
+    filter: drop-shadow(0 0 5px var(--gold-glow));
+}
+
+.signature-name {
+    font-family: var(--font-accent);
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--gold);
+}
+
+/* ---------- TRUST BADGES ---------- */
+.trust-badges {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.trust-badge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.trust-badge i {
+    font-size: 1.2rem;
+    color: var(--gold);
+}
+
+.trust-badge span {
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--white-soft);
+}
+
+/* ---------- PAYMENT METHODS ---------- */
+.footer-bottom-row {
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.payment-methods {
+    display: flex;
+    gap: 20px;
+    font-size: 1.8rem;
+    color: var(--white-muted);
+    opacity: 0.5;
+    transition: var(--transition);
+}
+
+.payment-methods:hover {
+    opacity: 0.8;
+}
+
+.payment-methods i:hover {
+    color: var(--gold);
+}
+

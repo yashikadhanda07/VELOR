@@ -1,0 +1,10 @@
+<svg width="1920" height="600" viewBox="0 0 1920 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="600" fill="#050505"/>
+    <circle cx="300" cy="300" r="400" fill="#c9a84c" opacity="0.05">
+        <animate attributeName="opacity" values="0.02;0.08;0.02" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1600" cy="300" r="400" fill="#c9a84c" opacity="0.05">
+        <animate attributeName="opacity" values="0.08;0.02;0.08" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <path d="M0 300C400 200 600 400 960 300C1320 200 1520 400 1920 300" stroke="#c9a84c" stroke-width="0.5" opacity="0.2"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg width="400" height="500" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="400" height="500" fill="#1a0505"/>
+    <defs>
+        <linearGradient id="rose" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#8a1a1a;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#4a0505;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    <path d="M200 150C280 150 320 220 320 320C320 420 280 450 200 450C120 450 80 420 80 320C80 220 120 150 200 150Z" fill="url(#rose)" stroke="#c9a84c" stroke-width="1"/>
+    <circle cx="200" cy="110" r="40" fill="#c9a84c"/>
+    <path d="M180 110L220 110M200 90L200 130" stroke="black" stroke-width="2"/>
+    <rect x="150" y="320" width="100" height="40" rx="20" fill="#c9a84c" opacity="0.8"/>
+    <text x="200" y="345" font-family="Playfair Display" font-size="12" font-weight="bold" fill="black" text-anchor="middle">ROSE DIVINA</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg width="400" height="500" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="400" height="500" fill="#1a0a2a"/>
+    <path d="M100 200C100 150 150 130 200 130C250 130 300 150 300 200V400C300 430 270 450 200 450C130 450 100 430 100 400V200Z" fill="#2a0a4a" stroke="#c9a84c"/>
+    <text x="200" y="320" font-family="Playfair Display" font-size="14" font-weight="bold" fill="#c9a84c" text-anchor="middle">VELVET ORCHID</text>
+    <circle cx="200" cy="90" r="30" fill="#c9a84c"/>
+</svg>

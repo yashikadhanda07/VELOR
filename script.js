@@ -323,24 +323,32 @@ if (expNumber) {
     observer.observe(expNumber);
 }
 
-// ========== TYPING EFFECT FOR HERO BADGE ==========
-const heroBadge = document.querySelector('.hero-badge');
+// ========== FLOATING GOLD DUST PARTICLES (BOTTLE) ==========
+function createBottleDust() {
+    const dustContainer = document.getElementById('bottleDust');
+    if (!dustContainer) return;
 
-if (heroBadge) {
-    const originalText = heroBadge.textContent;
-    heroBadge.textContent = '';
+    const dustCount = 25;
 
-    setTimeout(() => {
-        let i = 0;
-        const typeInterval = setInterval(() => {
-            heroBadge.textContent += originalText[i];
-            i++;
-            if (i >= originalText.length) {
-                clearInterval(typeInterval);
-            }
-        }, 50);
-    }, 2400);
+    for (let i = 0; i < dustCount; i++) {
+        const dust = document.createElement('div');
+        dust.classList.add('gold-dust-particle');
+
+        const size = Math.random() * 2.5 + 1;
+        dust.style.width = `${size}px`;
+        dust.style.height = `${size}px`;
+        dust.style.left = `${Math.random() * 100}%`;
+        dust.style.top = `${Math.random() * 100}%`;
+        dust.style.setProperty('--dust-delay', `${Math.random() * 6}s`);
+        dust.style.setProperty('--dust-duration', `${Math.random() * 4 + 4}s`);
+        dust.style.setProperty('--dust-drift', `${(Math.random() - 0.5) * 30}px`);
+        dust.style.setProperty('--dust-drift-end', `${(Math.random() - 0.5) * 20}px`);
+
+        dustContainer.appendChild(dust);
+    }
 }
+
+createBottleDust();
 
 // ========== IMAGE LAZY LOADING ==========
 const images = document.querySelectorAll('.product-image, .about-image');

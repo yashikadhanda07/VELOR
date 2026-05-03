@@ -1,0 +1,6 @@
+<svg width="400" height="500" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="400" height="500" fill="#0a1a0a"/>
+    <rect x="110" y="130" width="180" height="320" rx="15" fill="#222" stroke="#e0e0e0"/>
+    <text x="200" y="320" font-family="Playfair Display" font-size="14" font-weight="bold" fill="#e0e0e0" text-anchor="middle">SILVER WOODS</text>
+    <rect x="160" y="70" width="80" height="60" fill="#e0e0e0"/>
+</svg>

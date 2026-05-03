@@ -1,0 +1,12 @@
+<svg width="400" height="500" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="400" height="500" fill="#051a1a"/>
+    <defs>
+        <linearGradient id="mist" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#e0f0f0;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#b0d0d0;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    <rect x="110" y="140" width="180" height="300" rx="90" fill="url(#mist)" stroke="#c9a84c" stroke-width="0.5"/>
+    <rect x="160" y="70" width="80" height="70" rx="5" fill="#c9a84c"/>
+    <text x="200" y="320" font-family="Playfair Display" font-size="14" font-weight="bold" fill="#333" text-anchor="middle">FLEUR DE LUNE</text>
+</svg>
